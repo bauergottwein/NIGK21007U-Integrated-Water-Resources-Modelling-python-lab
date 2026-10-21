@@ -26,13 +26,12 @@ Follow these instructions if you are working on your own personal computer.
    * **Install Pixi:** Copy and paste the command for your operating system:
 
      **Windows:**
-     ```powershell
-     iwr -useb [https://pixi.sh/install.ps1](https://pixi.sh/install.ps1) | iex
      ```
-
+     iwr -useb https://pixi.sh/install.ps1 | iex
+     ```
      **macOS / Linux:**
-     ```bash
-     curl -fsSL [https://pixi.sh/install.sh](https://pixi.sh/install.sh) | bash
+     ```
+     curl -fsSL https://pixi.sh/install.sh | bash
      ```
 
    * **Restart Terminal:** Click the **Trash Can icon** in the top-right of the terminal panel, then press `Ctrl + ` ` to open a new terminal.
